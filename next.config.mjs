@@ -1,18 +1,14 @@
 const isProd = process.env.NODE_ENV === 'production';
 
-// Content-Security-Policy: allow exactly what the app uses —
-// self scripts + Next inline bootstrap, inline styles (Tailwind/generated art),
-// Google Fonts, Jikan/YouTube images, YouTube embeds, same-origin fetches +
-// the metadata API, and same-origin/HTTPS media for licensed streams.
+// Content-Security-Policy: this site is now a single static landing page
+// that links out to the Nekomo app — no fetches, no embeds, no media.
 const csp = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline'", // Next.js emits inline bootstrap scripts
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-  "img-src 'self' data: https:",
+  "img-src 'self' data:",
   "font-src 'self' https://fonts.gstatic.com",
-  "connect-src 'self' https://api.jikan.moe",
-  "media-src 'self' https:",
-  "frame-src https://www.youtube.com https://www.youtube-nocookie.com",
+  "connect-src 'self'",
   "form-action 'self'",
   "frame-ancestors 'none'",
   "base-uri 'self'",
@@ -34,13 +30,6 @@ const securityHeaders = [
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  images: {
-    remotePatterns: [
-      { protocol: 'https', hostname: 'cdn.myanimelist.net' },
-      { protocol: 'https', hostname: 'img.youtube.com' },
-      { protocol: 'https', hostname: 'i.ytimg.com' },
-    ],
-  },
   async headers() {
     return [{ source: '/(.*)', headers: securityHeaders }];
   },

@@ -21,9 +21,6 @@ const config: Config = {
         },
         ink: { DEFAULT: withAlpha('--ink'), muted: withAlpha('--ink-muted') },
         line: withAlpha('--line'),
-        success: withAlpha('--success'),
-        warn: withAlpha('--warn'),
-        danger: withAlpha('--danger'),
       },
       fontFamily: {
         sans: ['Inter', 'Segoe UI', 'system-ui', 'sans-serif'],
