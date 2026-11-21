@@ -75,3 +75,7 @@ To change where the countdown/buttons point, edit `APP_URL` and `LINKS` in
 - This is an original demo project — it shares no code, branding, or assets
   with any existing anime site.
 - `SITE_URL` (optional) sets the canonical URL used in page metadata.
+
+---
+
+*This project is developed and maintained by [Nekosphere](https://github.com/Nekomo-App) — founded, developed, and led by [N3K0](https://github.com/MarshMeadow).*
