@@ -7,17 +7,17 @@
    single static landing page (no theme studio / settings to switch it). */
 
 :root {
-  --bg: 16 10 18;
-  --bg-alt: 27 16 27;
-  --card: 38 19 35;
-  --line: 66 36 58;
-  --ink: 247 239 245;
-  --ink-muted: 189 169 184;
-  --accent: 217 43 131;
-  --accent-dark: 122 23 79;
-  --accent-mid: 142 42 104;
-  --accent-light: 244 167 205;
-  --radius: 12px;
+  --bg: 12 5 8;
+  --bg-alt: 21 9 16;
+  --card: 34 15 23;
+  --line: 62 27 39;
+  --ink: 247 236 240;
+  --ink-muted: 185 146 159;
+  --accent: 229 57 95;
+  --accent-dark: 141 34 73;
+  --accent-mid: 185 45 84;
+  --accent-light: 255 92 122;
+  --radius: 16px;
 }
 
 html {
@@ -28,8 +28,9 @@ body {
   @apply bg-bg text-ink font-sans antialiased;
   overflow-x: clip;
   background-image:
-    radial-gradient(1200px 500px at 80% -10%, rgb(var(--accent-dark) / 0.22), transparent 60%),
-    radial-gradient(900px 400px at -10% 20%, rgb(var(--accent-mid) / 0.14), transparent 60%);
+    radial-gradient(1200px 500px at 80% -10%, rgb(var(--accent-light) / 0.13), transparent 60%),
+    radial-gradient(900px 420px at -10% 22%, rgb(var(--accent-dark) / 0.22), transparent 60%),
+    linear-gradient(160deg, rgb(var(--accent-light) / 0.08), rgb(var(--accent-dark) / 0.06) 55%, rgb(var(--bg-alt)));
   background-attachment: fixed;
 }
 
@@ -79,6 +80,41 @@ body {
 }
 .fade-up {
   animation: fade-up 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Main-site gradient helpers */
+.text-grad {
+  background: linear-gradient(120deg, #fff 20%, #ffb3c2 55%, rgb(var(--accent-light)));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, rgb(var(--accent-light)), rgb(var(--accent)));
+  color: #fff;
+  transition: filter 0.2s, box-shadow 0.2s, transform 0.15s;
+}
+.btn-primary:hover {
+  filter: brightness(1.12);
+  box-shadow: 0 8px 40px rgb(var(--accent) / 0.5);
+}
+.btn-primary:active {
+  transform: scale(0.97);
+}
+
+.btn-ghost {
+  border: 1px solid rgb(var(--line));
+  color: rgb(var(--ink-muted));
+  transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.15s;
+}
+.btn-ghost:hover {
+  background: rgb(var(--accent-light) / 0.1);
+  border-color: rgb(var(--accent-light) / 0.3);
+  color: #fff;
+}
+.btn-ghost:active {
+  transform: scale(0.97);
 }
 
 @media (prefers-reduced-motion: reduce) {

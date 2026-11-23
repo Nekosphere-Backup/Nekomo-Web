@@ -3,8 +3,8 @@
 This website previously hosted a full anime discovery/streaming demo. That
 service has been **shut down** — Nekomo now lives in the Nekomo app instead.
 
-This repo now serves a single static landing page, styled with Nekomo's
-dark, pink-accented theme, that sends visitors on to the real app rather than
+This repo now serves a single static landing page, styled with the official nekomoapp.netlify.app
+sakura theme — near-black background, crimson accent, gradient buttons, that sends visitors on to the real app rather than
 silently redirecting them:
 
 - A countdown automatically navigates to the Nekomo app after a few seconds.

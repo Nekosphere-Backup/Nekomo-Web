@@ -27,10 +27,10 @@ export default function HomePage() {
 
   return (
     <div className="flex min-h-screen flex-1 flex-col items-center justify-center px-4 py-16 text-center">
-      <div className="fade-up flex max-w-lg flex-col items-center gap-6">
+      <div className="fade-up glass flex max-w-lg flex-col items-center gap-6 rounded-2xl px-8 py-10 shadow-glow">
         <Logo size={48} />
 
-        <h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
+        <h1 className="text-grad font-display text-2xl font-bold tracking-tight sm:text-3xl">
           This website has been retired
         </h1>
         <p className="text-sm text-ink-muted sm:text-base">
@@ -48,8 +48,8 @@ export default function HomePage() {
               rel="noreferrer"
               className={
                 link.primary
-                  ? 'rounded-full bg-rose px-6 py-3 text-sm font-semibold text-white shadow-glow transition-colors hover:bg-rose-mid'
-                  : 'rounded-full border border-line bg-card px-6 py-3 text-sm font-medium text-ink-muted transition-colors hover:border-rose hover:text-white'
+                  ? 'btn-primary rounded-full px-6 py-3 text-sm font-semibold shadow-glow-sm'
+                  : 'btn-ghost rounded-full px-6 py-3 text-sm font-medium'
               }
             >
               {link.label}

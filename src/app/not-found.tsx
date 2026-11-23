@@ -10,7 +10,7 @@ export default function NotFound() {
       </p>
       <Link
         href="/"
-        className="rounded-full bg-rose px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-rose-mid"
+        className="btn-primary rounded-full px-6 py-2.5 text-sm font-semibold shadow-glow-sm"
       >
         Back home
       </Link>
