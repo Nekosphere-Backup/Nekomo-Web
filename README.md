@@ -1,3 +1,7 @@
+> **Mirror backup of [Nekomo-App/Nekomo-Web](https://github.com/Nekomo-App/Nekomo-Web)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Nekomo Web (retired)
 
 This website previously hosted a full anime discovery/streaming demo. That
